@@ -3,7 +3,7 @@
 #
 # parity_stdin INPUT ARGS...  — yup-cat reading stdin must match GNU `cat`.
 # parity_file  INPUT ARGS...  — yup-cat reading file operands must match GNU.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 sample='alpha
